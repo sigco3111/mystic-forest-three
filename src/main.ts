@@ -5,7 +5,7 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 const canvas = document.querySelector<HTMLCanvasElement>('#scene');
 
 if (!canvas) {
-  throw new Error('Canvas element was not found.');
+  throw new Error('캔버스 요소를 찾을 수 없습니다.');
 }
 
 const renderer = new THREE.WebGLRenderer({
